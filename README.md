@@ -78,7 +78,7 @@ Tools for meetings, collaboration, and remote communication.
 
 - [Google Meet](https://meet.google.com/) — Video conferencing platform from Google.
 - [Jitsi Meet](https://meet.jit.si/) — Open-source video conferencing solution.
-- [Microsoft Teams Meetings](https://www.microsoft.com/microsoft-teams) — Integrated meetings and collaboration.
+- [Microsoft Teams Meetings](https://www.microsoft.com/en-us/microsoft-teams/video-conferencing) — Integrated meetings and collaboration.
 - [Whereby](https://whereby.com/) — Browser-based video meetings.
 - [Zoom](https://zoom.us/) — Video conferencing and webinar platform.
 
@@ -108,7 +108,7 @@ Tools and services for managing distributed organizations.
 
 Resources supporting location-independent work.
 
-- [Nomad List](https://nomadlist.com/) — Data and rankings for digital nomad destinations.
+- [Nomads.com](https://nomads.com/) — Data and rankings for digital nomad destinations.
 - [SafetyWing](https://safetywing.com/) — Insurance and services for remote workers and nomads.
 - [Outsite](https://www.outsite.co/) — Coliving and coworking spaces worldwide.
 - [Selina](https://www.selina.com/) — Accommodation and coworking network.
@@ -121,7 +121,6 @@ Guides, reports, and educational content about remote work.
 
 - [Buffer State of Remote Work](https://buffer.com/state-of-remote-work) — Annual research on remote work trends.
 - [GitLab Remote Work Guide](https://handbook.gitlab.com/handbook/company/culture/all-remote/) — Comprehensive guide to all-remote operations.
-- [Remote Work Association](https://remoteworkassociation.org/) — Remote work advocacy and resources.
 - [Harvard Business Review](https://hbr.org/) — Research and analysis on remote and hybrid work.
 - [Coursera](https://www.coursera.org/) — Courses covering remote collaboration and productivity.
 - [LinkedIn Learning](https://www.linkedin.com/learning/) — Professional development and remote work courses.
@@ -131,7 +130,6 @@ Guides, reports, and educational content about remote work.
 Communities and networks for remote professionals.
 
 - [Digital Nomads Network](https://digitalnomadsnetwork.org/) — Community for digital nomads and remote workers.
-- [Nomad List Community](https://nomadlist.com/) — Community of location-independent professionals.
 - [Indie Hackers](https://www.indiehackers.com/) — Community for founders and remote entrepreneurs.
 - [r/digitalnomad](https://www.reddit.com/r/digitalnomad/) — Digital nomad discussion community.
 - [r/remotework](https://www.reddit.com/r/remotework/) — Discussions on remote careers and work.
