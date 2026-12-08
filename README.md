@@ -114,6 +114,7 @@ Resources supporting location-independent work.
 - [Selina](https://www.selina.com/) — Accommodation and coworking network.
 - [Coworker](https://www.coworker.com/) — Global coworking directory.
 - [Workfrom](https://workfrom.co/) — -friendly locations and workspaces.
+- [IMBA Wallet](https://imbawallet.com/) - Multi-chain crypto wallet (USDT, TON, BTC) with 3-D Secure virtual Visa/Mastercard cards (Apple Pay & Google Pay), instant Travel eSIMs across 150+ countries, and ~20,000 digital gift cards.
 
 ## Learning Resources
 
