@@ -60,6 +60,7 @@ Tools that help remote professionals stay productive.
 - [RescueTime](https://www.rescuetime.com/) — Productivity analytics and focus monitoring.
 - [Forest](https://www.forestapp.cc/) — Focus enhancement application.
 - [Toggl Track](https://toggl.com/track/) — Time tracking and reporting platform.
+- [Cotton for Remote Workers](https://www.heycotton.app/for/remote-workers) — Chrome extension AI assistant that builds a Today page each morning, shows only the mail that needs you, and keeps notes from every call; freemium, from $15/month.
 
 ## Project Management
 
