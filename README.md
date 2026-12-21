@@ -38,6 +38,7 @@ Platforms focused on remote and distributed work opportunities.
 - [Remotive](https://remotive.com/) —  community and job platform.
 - [Jobspresso](https://jobspresso.co/) — Remote jobs in technology, marketing, and support.
 - [Arc](https://arc.dev/) — Remote opportunities for developers and technical professionals.
+- [Jobicy](https://jobicy.com) — Remote job board with salary ranges and a free no-key API.
 
 ## Communication & Collaboration
 
