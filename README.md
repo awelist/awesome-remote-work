@@ -60,6 +60,7 @@ Tools that help remote professionals stay productive.
 - [RescueTime](https://www.rescuetime.com/) — Productivity analytics and focus monitoring.
 - [Forest](https://www.forestapp.cc/) — Focus enhancement application.
 - [Toggl Track](https://toggl.com/track/) — Time tracking and reporting platform.
+- [FocusBill](https://www.focusbill.me/) — Chrome extension for tracking client hours and creating PDF invoices.
 
 ## Project Management
 
