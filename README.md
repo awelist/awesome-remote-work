@@ -44,6 +44,7 @@ Platforms focused on remote and distributed work opportunities.
 Tools that help distributed teams communicate effectively.
 
 - [Slack](https://slack.com/) — Team messaging and collaboration platform.
+- [Standup Tools](https://standup.tools/) — Shared speaker order and task board for live team standups and retrospectives.
 - [Microsoft Teams](https://www.microsoft.com/microsoft-teams) — Workplace communication and collaboration suite.
 - [Discord](https://discord.com/) — Community and team communication platform.
 - [Mattermost](https://mattermost.com/) — Open-source team collaboration platform.
