@@ -1,22 +1,14 @@
-# Awesome Remote Work [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Remote Work
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support)
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome)
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of tools, platforms, resources, communities, and guides for remote work.
 
-Remote work has transformed how people build careers, run businesses, collaborate with teams, and live around the world. Whether working from home, a coworking space, or while traveling, remote professionals rely on technology, communication practices, productivity systems, and flexible work arrangements to succeed.
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-This list is intended for remote workers, distributed teams, freelancers, entrepreneurs, digital nomads, managers, and organizations building remote-first cultures.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
+## Table of Contents
 
 - [Remote Job Platforms](#remote-job-platforms)
-- [Communication & Collaboration](#communication--collaboration)
-- [Productivity & Organization](#productivity--organization)
+- [Communication & Collaboration](#communication-collaboration)
+- [Productivity & Organization](#productivity-organization)
 - [Project Management](#project-management)
 - [Video Conferencing](#video-conferencing)
 - [Knowledge Management](#knowledge-management)
@@ -25,6 +17,16 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Learning Resources](#learning-resources)
 - [Communities](#communities)
 - [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of tools, platforms, resources, communities, and guides for remote work.
+
+Remote work has transformed how people build careers, run businesses, collaborate with teams, and live around the world. Whether working from home, a coworking space, or while traveling, remote professionals rely on technology, communication practices, productivity systems, and flexible work arrangements to succeed.
+
+This list is intended for remote workers, distributed teams, freelancers, entrepreneurs, digital nomads, managers, and organizations building remote-first cultures.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Remote Job Platforms
 
@@ -158,4 +160,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
