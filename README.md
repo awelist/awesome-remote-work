@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of tools, platforms, resources, communities, and guides for remote work.
+
+Remote work has transformed how people build careers, run businesses, collaborate with teams, and live around the world. Whether working from home, a coworking space, or while traveling, remote professionals rely on technology, communication practices, productivity systems, and flexible work arrangements to succeed.
+
+This list is intended for remote workers, distributed teams, freelancers, entrepreneurs, digital nomads, managers, and organizations building remote-first cultures.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Remote Job Platforms](#remote-job-platforms)
@@ -19,14 +27,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of tools, platforms, resources, communities, and guides for remote work.
-
-Remote work has transformed how people build careers, run businesses, collaborate with teams, and live around the world. Whether working from home, a coworking space, or while traveling, remote professionals rely on technology, communication practices, productivity systems, and flexible work arrangements to succeed.
-
-This list is intended for remote workers, distributed teams, freelancers, entrepreneurs, digital nomads, managers, and organizations building remote-first cultures.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Remote Job Platforms
 
