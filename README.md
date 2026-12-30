@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of tools, platforms, resources, communities, and guides for remote work.
 
@@ -10,7 +10,7 @@ Remote work has transformed how people build careers, run businesses, collaborat
 
 This list is intended for remote workers, distributed teams, freelancers, entrepreneurs, digital nomads, managers, and organizations building remote-first cultures.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -141,16 +141,16 @@ Communities and networks for remote professionals.
 
 ## Related Awesome Lists
 
-- [Awesome Digital Nomads](https://github.com/brandonhimpfen/awesome-digital-nomads) — Resources, tools, and platforms for digital nomads.
-- [Awesome Productivity](https://github.com/brandonhimpfen/awesome-productivity) — Productivity tools, workflows, and resources.
-- [Awesome Microsoft Teams](https://github.com/brandonhimpfen/awesome-microsoft-teams) — Resources and tools for Microsoft Teams.
-- [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas) — Software-as-a-Service platforms and resources.
-- [Awesome Online Learning](https://github.com/brandonhimpfen/awesome-online-learning) — Platforms and resources for digital learning.
-- [Awesome Self-Learning](https://github.com/brandonhimpfen/awesome-self-learning) — Resources for independent learning and skill development.
-- [Awesome Digital Marketing](https://github.com/brandonhimpfen/awesome-digital-marketing) — Marketing tools and resources for remote professionals.
-- [Awesome AI](https://github.com/brandonhimpfen/awesome-ai) — Artificial intelligence tools and resources.
-- [Awesome ChatGPT](https://github.com/brandonhimpfen/awesome-chatgpt) — ChatGPT tools, prompts, and workflows.
-- [Awesome LinkedIn](https://github.com/brandonhimpfen/awesome-linkedin) — Resources and tools for professional networking.
+- [Awesome Digital Nomads](https://github.com/awelist/awesome-digital-nomads) — Resources, tools, and platforms for digital nomads.
+- [Awesome Productivity](https://github.com/awelist/awesome-productivity) — Productivity tools, workflows, and resources.
+- [Awesome Microsoft Teams](https://github.com/awelist/awesome-microsoft-teams) — Resources and tools for Microsoft Teams.
+- [Awesome SaaS](https://github.com/awelist/awesome-saas) — Software-as-a-Service platforms and resources.
+- [Awesome Online Learning](https://github.com/awelist/awesome-online-learning) — Platforms and resources for digital learning.
+- [Awesome Self-Learning](https://github.com/awelist/awesome-self-learning) — Resources for independent learning and skill development.
+- [Awesome Digital Marketing](https://github.com/awelist/awesome-digital-marketing) — Marketing tools and resources for remote professionals.
+- [Awesome AI](https://github.com/awelist/awesome-ai) — Artificial intelligence tools and resources.
+- [Awesome ChatGPT](https://github.com/awelist/awesome-chatgpt) — ChatGPT tools, prompts, and workflows.
+- [Awesome LinkedIn](https://github.com/awelist/awesome-linkedin) — Resources and tools for professional networking.
 
 ## Contribute
 
